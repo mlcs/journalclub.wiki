@@ -1,0 +1,2 @@
+In this Wiki we summarize all important information in the group including paper summaries, videos, etc.
+Feel free to add or change the content.
