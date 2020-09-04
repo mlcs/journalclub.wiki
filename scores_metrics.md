@@ -1,22 +1,6 @@
 # Prediction scores and metrics
 
 ## Time-series data
-
-### Keyword sample
-
--   Quantile score
--   Cross validation error
-    -   Leave one out error
--   Correlation coefficients
--   Wasserstein metric
-
-Comparing Time series:
--   Correlations
--   Eucledian Distance
--   Dynamic Time Warping: DTW finds an optimal match between two sequences of feature vectors which allows for stretched and compressed sections of the sequence.
--   Mutual Information: Entropy based metric, introduced by Shannon. Applied to time series, there are quite a few papers by now. For example (this)[<https://arxiv.org/abs/0904.4753>].
--   iSAX: The final one I want to flag is the so-called “Motif Discovery” and the related (iSAX)[<http://www.cs.ucr.edu/~eamonn/iSAX.pdf>] representation of time series (by Eamon Keogh), which is very scalable.
-
 ### Scale-dependent errors
 ----------------------
 
@@ -146,9 +130,6 @@ Idea: Similar to convolution of two signals, i.e. shifting one signal with respe
 
 ## Spatial Data
 ============
-
 -   saliency maps: highlights which changes in the input would most affect the output.
-
 -   heat maps: highlights which inputs are most important for the prediction
 
-Saliency maps
