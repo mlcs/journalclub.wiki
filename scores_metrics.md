@@ -128,9 +128,10 @@ Idea: Similar to convolution of two signals, i.e. shifting one signal with respe
 
 > <img src="https://render.githubusercontent.com/render/math?math=(f \star g)(\tau)\ \triangleq \int_{-\infty}^{\infty} f^*(t) g(t+\tau)\,dt">
 
-<span>0.5</span> ![Cross correlation of f and g](images/crosscorrelation "fig:")
 
-<span>0.5</span> ![Window time lagged cross correlation](images/wtlcc "fig:")
+<img src="images/crosscorrelation.png" width="200" />  <img src="images/wtlcc.png" width="200" />
+ 
+![fig1](images/crosscorrelation.png "Cross correlation of f and g") ![fig2](images/wtlcc.png "Window time lagged cross correlation")
 
 **Windowed time lagged cross correlations (WTLCC)** are an extension of TLCC where local correlations coefficients are computed for each lag-time which is then plotted as a matrix.
 
