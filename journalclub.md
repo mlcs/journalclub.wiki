@@ -108,12 +108,11 @@ The computational expensive cloud resolving model, SPCAM, is surrogated by train
 
 <a name="Rasp2020"/>
 
-## Journal Club 04.09.20 - Rasp, Thuerey 2020: Purely data-driven medium-range weather forecasting achieves comparable skill to physical
-models at similar resolution
+## Journal Club 04.09.20 - Rasp, Thuerey 2020: Purely data-driven medium-range weather forecasting achieves comparable skill to physical models at similar resolution
 
 [https://arxiv.org/pdf/2008.08626.pdf](https://arxiv.org/pdf/2008.08626.pdf)
 
-** Discussion **:
+**Discussion:**
 - input data 240 000 values at each time point (maybe three time steps) 
 - course grid of appox. 360km
 - ERA5 has a resolution of 0.25 degree (you can download even finer grid from ERA, probably interpolated)
@@ -122,7 +121,7 @@ models at similar resolution
 - gradients are in respect to time (i.e. sample direction)
 - median would be more expressive to capture extreme events
 
-** Idea which came up: **
+**Idea which came up:**
 
 Course grain the input in the lat/long space by a correlation matrix before feeding into an ML algorithm for ENSO prediction.
 - set a value threshold in adjacency matrix to reduce input data for each lead-time 
