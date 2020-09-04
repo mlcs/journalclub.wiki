@@ -5,6 +5,7 @@ Feel free to add or change the content.
 
 [Journal Club](journalclub)
 
+[Prediction scores and metrics](scores_metrics)
 
 
 ***
