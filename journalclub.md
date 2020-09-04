@@ -5,7 +5,7 @@
 
 [Journal Club 03.09.20 - Rasp 2018](#Rasp2018)
 
-[Journal Club 04.09.20: Rasp, Thuerey 2020](#Journal-Club-04.09.20:-Rasp,-Thuerey-2020)
+[Journal Club 04.09.20: Rasp, Thuerey 2020](#Rasp2020)
 
 ***
 
@@ -106,9 +106,9 @@ The computational expensive cloud resolving model, SPCAM, is surrogated by train
 -   related work: intra day extreme precipitation [Mishra 2018](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018GL078689)
 
 
-## Journal Club 04.09.20 - Rasp, Thuerey 2020 
+<a name="Rasp2020"/>
 
-Purely data-driven medium-range weather forecasting achieves comparable skill to physical
+## Journal Club 04.09.20 - Rasp, Thuerey 2020: Purely data-driven medium-range weather forecasting achieves comparable skill to physical
 models at similar resolution
 
 [https://arxiv.org/pdf/2008.08626.pdf](https://arxiv.org/pdf/2008.08626.pdf)
@@ -123,6 +123,7 @@ models at similar resolution
 - median would be more expressive to capture extreme events
 
 ** Idea which came up: **
+
 Course grain the input in the lat/long space by a correlation matrix before feeding into an ML algorithm for ENSO prediction.
 - set a value threshold in adjacency matrix to reduce input data for each lead-time 
 - combines climate networks with learning algorithms
