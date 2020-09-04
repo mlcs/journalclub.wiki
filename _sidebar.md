@@ -1,6 +1,6 @@
 ## Table of contents
 
-[Journal Club](jounalclub)
+[Journal Club](jounalclub.md)
 
 * [Journal Club 01.09.20 - Renard 2019](journalclub.md#Renard2019)
 
