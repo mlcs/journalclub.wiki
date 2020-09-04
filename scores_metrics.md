@@ -1,30 +1,18 @@
-**Machine Learning in Climate Sciences** **University of Tübingen**
+# Scores and metrices for prediction
 
-Jakob Schloer
-
-<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
-
-
-Time-series data
-================
+## Time-series data
 
 Keyword sample
 --------------
 
 -   Quantile score
-
 -   Cross validation error
-
     -   Leave one out error
-
 -   Correlation coefficients
-
 -   Wasserstein metric
 
 Comparing Time series:
-
 -   Correlations
-
 -   Eucledian Distance
 
 -   Dynamic Time Warping: DTW finds an optimal match between two sequences of feature vectors which allows for stretched and compressed sections of the sequence.
@@ -48,17 +36,13 @@ Minimizing MAE leads to prediction of median.
 
 **Mean square error (MSE)**
 
-<img src="https://render.githubusercontent.com/render/math?math=
-        MSE = mean(|y - \hat{y}_i|^2|^2)
-    ">
+<img src="https://render.githubusercontent.com/render/math?math=MSE = mean(|y - \hat{y}_i|^2)">
 
 Strongly penalizes large wrong predictions
 
 **Root mean square error (RMSE)**
 
-<img src="https://render.githubusercontent.com/render/math?math=
-         RMSE = \sqrt{mean(|y_i - \hat{y}_i|^2)}
-    ">
+> <img src="https://render.githubusercontent.com/render/math?math=RMSE = \sqrt{mean(|y_i - \hat{y}_i|^2)}">
 
 Minimizing RMSE leads to prediction of mean
 
