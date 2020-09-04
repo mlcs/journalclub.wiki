@@ -1,3 +1,5 @@
+# Table of contents
+
 [Journal Club](#papers)
 
 * [Journal Club 01.09.20 - Renard 2019](#Renard2019)
