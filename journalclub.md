@@ -5,6 +5,8 @@
 
 [Journal Club 03.09.20 - Rasp 2018](#Rasp2018)
 
+[Journal Club 04.09.20: Rasp, Thuerey 2020](#Journal-Club-04.09.20:-Rasp,-Thuerey-2020)
+
 ***
 
 
@@ -102,3 +104,28 @@ The computational expensive cloud resolving model, SPCAM, is surrogated by train
 -   pressure is exponential height
 -   related field: using NN for downscaling, i.e. form course to fine scale
 -   related work: intra day extreme precipitation [Mishra 2018](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018GL078689)
+
+
+## Journal Club 04.09.20 - Rasp, Thuerey 2020 
+
+Purely data-driven medium-range weather forecasting achieves comparable skill to physical
+models at similar resolution
+
+[https://arxiv.org/pdf/2008.08626.pdf](https://arxiv.org/pdf/2008.08626.pdf)
+
+** Discussion **:
+- input data 240 000 values at each time point (maybe three time steps) 
+- course grid of appox. 360km
+- ERA5 has a resolution of 0.25 degree (you can download even finer grid from ERA, probably interpolated)
+- running average over the year and plot variance 
+- seasonality may also play a role (same apply for long range phenomena, e.g. ENSO, where other periodic phenomena play a role)
+- gradients are in respect to time (i.e. sample direction)
+- median would be more expressive to capture extreme events
+
+** Idea which came up: **
+Course grain the input in the lat/long space by a correlation matrix before feeding into an ML algorithm for ENSO prediction.
+- set a value threshold in adjacency matrix to reduce input data for each lead-time 
+- combines climate networks with learning algorithms
+- Compare to NN which gets not processed input data. NN might learn the same thing. Either way would be interesting. 
+- [Rheinwalt2015](https://www.researchgate.net/profile/Aljoscha_Rheinwalt/publication/300285664_Teleconnections_in_Climate_Networks_A_Network-of-Networks_Approach_to_Investigate_the_Influence_of_Sea_Surface_Temperature_Variability_on_Monsoon_Systems/links/59772b83a6fdcc8348b175cd/Teleconnections-in-Climate-Networks-A-Network-of-Networks-Approach-to-Investigate-the-Influence-of-Sea-Surface-Temperature-Variability-on-Monsoon-Systems.pdf)
+ 
