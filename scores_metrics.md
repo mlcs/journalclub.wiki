@@ -2,6 +2,9 @@
 
 Jakob Schloer
 
+<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
+
+
 Time-series data
 ================
 
@@ -37,9 +40,9 @@ The errors are on the same scale as the data, i.e. different data sets cannot be
 
 **Mean absolute error (MAE)**
 
-\[\begin{aligned}
-        MAE = mean(|y_i - \hat{y}_i|) = \frac{1}{N} \sum_{i=1}^{N} |y_i - \hat{y}_i|
-    \end{aligned}\]
+$$
+MAE = mean(|y_i - \hat{y}_i|) = \frac{1}{N} \sum_{i=1}^{N} |y_i - \hat{y}_i|
+$$
 
 Minimizing MAE leads to prediction of median.
 
