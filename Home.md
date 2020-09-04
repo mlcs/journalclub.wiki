@@ -106,6 +106,8 @@ The computational expensive cloud resolving model, SPCAM, is surrogated by train
 -   The network is able to interpolate between different temperature scenarios but fails on extrapolation
 -   NNCAM outperforms a parametrized surrogate model, CTRLCAM
 
+[[images/Rasp2018.jpg]]
+
 **Method:**
 -   NN with 9 layers and 256 nodes per layer
 -   dimension of data point: x=94, y=65 with 140 mio training points
