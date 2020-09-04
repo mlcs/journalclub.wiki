@@ -3,7 +3,7 @@ Feel free to add or change the content.
 
 ## Table of Contents
 
-[Journal Clubs](#papers)
+[Journal Club](journalclub)
 
 
 
