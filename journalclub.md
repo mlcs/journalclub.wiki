@@ -1,5 +1,3 @@
-<a name="papers"/>
-
 # Journal Clubs
 [Journal Club 01.09.20 - Renard 2019](#Renard2019)
 
