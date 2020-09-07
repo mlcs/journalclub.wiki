@@ -210,7 +210,7 @@ Properties:
 -   deal with signals of different length
 -   requires interpolation of missing data
 
-<img src="images/dynamicTimeWrapping.JPG" width="400" />
+<img src="images/dynamicTimeWrapping.JPG" width="300" />
 
 
 
@@ -222,7 +222,7 @@ timepoint. The phase between signals is refered to as angle which is
 obtained by a Hilbert transformation of the signals. Phase coherence can
 be quantified by subtracting the angular difference from 1.
 
-<img src="images/instantaneous_phase_synchrony.png" width="400" />
+<img src="images/instantaneous_phase_synchrony.png" width="700" />
 
 <http://jinhyuncheong.com/jekyll/update/2017/12/10/Timeseries_synchrony_tutorial_and_simulations.html>
 
