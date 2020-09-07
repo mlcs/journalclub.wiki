@@ -123,8 +123,11 @@ The computational expensive cloud resolving model, SPCAM, is surrogated by train
 
 **Idea which came up:**
 
-Course grain the input in the lat/long space by a correlation matrix before feeding into an ML algorithm for ENSO prediction.
-- set a value threshold in adjacency matrix to reduce input data for each lead-time 
+Course grain the input at the lat/lon nodes by a correlation matrix to create an adjacency matrix. This would reduce dimension to relevant correlations to before feeding into an ML algorithm for e.g. ENSO prediction.
+This would reduce the input to relevant patterns that any ML approach must anyway recognize.
+Ideas how to proceed are:
+- set a value threshold in adjacency matrix to reduce input data for each lead-time
+- do this for a set of input variables (SST, precipitation, windspeed at different pressure levels...) 
 - combines climate networks with learning algorithms
 - Compare to NN which gets not processed input data. NN might learn the same thing. Either way would be interesting. 
 - [Rheinwalt2015](https://www.researchgate.net/profile/Aljoscha_Rheinwalt/publication/300285664_Teleconnections_in_Climate_Networks_A_Network-of-Networks_Approach_to_Investigate_the_Influence_of_Sea_Surface_Temperature_Variability_on_Monsoon_Systems/links/59772b83a6fdcc8348b175cd/Teleconnections-in-Climate-Networks-A-Network-of-Networks-Approach-to-Investigate-the-Influence-of-Sea-Surface-Temperature-Variability-on-Monsoon-Systems.pdf)
