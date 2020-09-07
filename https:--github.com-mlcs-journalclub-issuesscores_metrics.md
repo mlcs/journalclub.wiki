@@ -1,7 +1,28 @@
 # Prediction scores and metrics
 
-## Time-series data
-### Scale-dependent errors
+[Time-series data](#Time-series-data)
+> [Scale-dependent-errors](#Scale-dependent-errors)\
+> [Percentage errors](#Percentage-errors)\
+> [Scaled errors](#Scaled-errors)\
+> [Goodness of Fit](#Goodness-of-Fit)\
+> [Correlation and Synchrony](#Correlation-and-Synchrony)\
+> [Information/Entropy measures](#Information/Entropy-measures)\
+> [Cross-validation](#Cross-validation)
+
+[Spatial Data](#Spatial-data)
+
+[Spatial-temporal data](#Spatial-temporal-data)
+
+[Cluster data](#Cluster-data)
+
+[Probability Distributions](#Probability-Distributions)
+
+
+
+
+
+## Time series data
+### Scale dependent errors
 ----------------------
 
 The errors are on the same scale as the data, i.e. different data sets
@@ -52,11 +73,11 @@ Problems:
 
 Used to overcome the problems of MAPE 
 
-> <img src="https://render.githubusercontent.com/render/math?math=\large sMAPE = mean(\frac{|y_i - \hat{y}_i|}{(|y_i| + |\hat{y}_i|)/2})">
+> <img src="https://render.githubusercontent.com/render/math?math=\large sMAPE = mean(\frac{|y_i - \hat{y}_i|}{( |y_i| + |\hat{y}_i| )/2})">
 
 
 
-### Scaled error
+### Scaled errors
 ------------
 
 Alternative to percentage errors when comparing different datasets
@@ -99,7 +120,7 @@ Statistical test that measures the significance of the hypothesis given the data
 
 The sum of square errors follows the chi-square distribution if the errors are independent and normally distributed. The probability of the calculated $\chi^2$, $p(\chi^2)$ is called \"p-value\". If the p-value will be larger than the threshold <img src="https://render.githubusercontent.com/render/math?math=\large \alpha">, the hypothesis is significant.
 
-<img src="images/chi_2.png" width="100" />
+<img src="images/chi_2.png" width="400" />
 
 
 
@@ -125,7 +146,7 @@ Here, we assume model 1 with k_1 number of parameters and model 2 with k_2 numbe
     happens to be the case in the equation above. The ratio of the two
     scaled chi-square distributions is described by the F-distribution.
 
-	<img src="images/f_distribution.png" width="200" />
+	<img src="images/f_distribution.png" width="400" />
 
 4.  We can evaluate the probability of occurrence p and compare it to our threshold value <img src="https://render.githubusercontent.com/render/math?math=\large \alpha"> (some small number we choose). If <img src="https://render.githubusercontent.com/render/math?math=\large p < \alpha"> we can conclude that model 1 is able to explain the variance in the data better than model 2.
 
@@ -253,7 +274,7 @@ useful in forecasting another.
 
 
 
-## Spatial Data
+## Spatial data
 ----------------------------
 
 -   Euclidian distance (ACC)
@@ -267,7 +288,7 @@ useful in forecasting another.
 
 
 
-## Spatial-temporal data
+## Spatial temporal data
 ---------------------
 
 
