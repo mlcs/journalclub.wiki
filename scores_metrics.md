@@ -62,7 +62,6 @@ Used to overcome the problems of MAPE
 Alternative to percentage errors when comparing different datasets
 
 
-
 **Mean absolute scaled error (MASE)** 
 
 > <img src="https://render.githubusercontent.com/render/math?math=\large MASE = \frac{mean(|y_i - \hat{y}_i|)}{\frac{1}{N-1} \sum_{t=2}^{N} |y_t - y_{t-1}|}"> 
@@ -103,6 +102,7 @@ The sum of square errors follows the chi-square distribution if the errors are i
 <img src="images/chi_2.png" width="100" />
 
 
+
 **F-test**
 
 The F-value expresses how much of the model has improved compared to the mean (null hypothesis) given the variance of the model and data.
@@ -115,7 +115,7 @@ Here, we assume model 1 with k_1 number of parameters and model 2 with k_2 numbe
 
 2.  The F-statistics of the two regression models is obtained by
 
-    	> <img src="https://render.githubusercontent.com/render/math?math=\large F = \frac{\frac{RSS_1 - RSS_2}{k_1 - k_2}}{\frac{RSS_2}{n-k_2}}">
+    <img src="https://render.githubusercontent.com/render/math?math=\large F = \frac{\frac{RSS_1 - RSS_2}{k_1 - k_2}}{\frac{RSS_2}{n-k_2}}">
 
 	where n is the number of data points.
 
@@ -126,7 +126,6 @@ Here, we assume model 1 with k_1 number of parameters and model 2 with k_2 numbe
     scaled chi-square distributions is described by the F-distribution.
 
 	<img src="images/f_distribution.png" width="200" />
-
 
 4.  We can evaluate the probability of occurrence p and compare it to our threshold value <img src="https://render.githubusercontent.com/render/math?math=\large \alpha"> (some small number we choose). If <img src="https://render.githubusercontent.com/render/math?math=\large p < \alpha"> we can conclude that model 1 is able to explain the variance in the data better than model 2.
 
@@ -254,8 +253,8 @@ useful in forecasting another.
 
 
 
-### Spatial Data
-============
+## Spatial Data
+----------------------------
 
 -   Euclidian distance (ACC)
 -   correlation maps
@@ -268,7 +267,7 @@ useful in forecasting another.
 
 
 
-### Spatial-temporal data
+## Spatial-temporal data
 ---------------------
 
 
@@ -287,8 +286,8 @@ with latitude weighting factor
 
 
 
-### Cluster data
-============
+## Cluster data
+---------------------
 
 -   rang-index
 -   PIT diagram
@@ -296,8 +295,8 @@ with latitude weighting factor
 
 
 
-### Probability Distributions
-=========================
+## Probability Distributions
+---------------------
 
 -   KL-divergence
 -   Wasserstein metric
