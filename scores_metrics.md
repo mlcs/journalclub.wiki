@@ -18,6 +18,7 @@
 [Probability Distributions](#Probability-Distributions)
 
 
+<img src="images/overview.jpg" width="900" />
 
 
 
