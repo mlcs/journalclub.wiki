@@ -8,19 +8,19 @@ The errors are on the same scale as the data, i.e. different data sets cannot be
 
 **Mean absolute error (MAE)**
 
-> <img src="https://render.githubusercontent.com/render/math?math= \large MAE = mean(|y_i - \hat{y}_i|) = \frac{1}{N} \sum_{i=1}^{N} |y_i - \hat{y}_i|">
+> <img src="https://render.githubusercontent.com/render/math?math=\large MAE = mean(|y_i - \hat{y}_i|) = \frac{1}{N} \sum_{i=1}^{N} |y_i - \hat{y}_i|">
 
 Minimizing MAE leads to prediction of median.
 
 **Mean square error (MSE)**
 
-> <img src="https://render.githubusercontent.com/render/math?math=MSE = mean(|y - \hat{y}_i|^2|^2)">
+> <img src="https://render.githubusercontent.com/render/math?math=\large MSE = mean(|y - \hat{y}_i|^2|^2)">
 
 Strongly penalizes large wrong predictions
 
 **Root mean square error (RMSE)**
 
-> <img src="https://render.githubusercontent.com/render/math?math=RMSE = \sqrt{mean(|y_i - \hat{y}_i|^2)}">
+> <img src="https://render.githubusercontent.com/render/math?math=\large RMSE = \sqrt{mean(|y_i - \hat{y}_i|^2)}">
 
 Minimizing RMSE leads to prediction of mean
 
@@ -31,7 +31,7 @@ Percentage errors are unit free and therefore allow comparison of different data
 
 **Mean absolute percentage error (MAPE)**
 
-> <img src="https://render.githubusercontent.com/render/math?math=MAPE = mean(\frac{|y_i - \hat{y}_i|}{y_i})">
+> <img src="https://render.githubusercontent.com/render/math?math=\large MAPE = mean(\frac{|y_i - \hat{y}_i|}{y_i})">
 
 Problems:
 -   cannot be used if there are zero values
@@ -40,7 +40,7 @@ Problems:
 **Symmetric absolute percentage error (sMAPE)**
 Used to overcome the problems of MAPE
 
-> <img src="https://render.githubusercontent.com/render/math?math=sMAPE = mean(\frac{|y_i - \hat{y}_i|}{(|y_i| + |\hat{y}_i|)/2})">
+> <img src="https://render.githubusercontent.com/render/math?math=\large sMAPE = mean(\frac{|y_i - \hat{y}_i|}{(|y_i| + |\hat{y}_i|)/2})">
 
 ### Scaled error
 ------------
@@ -49,7 +49,7 @@ Alternative to percentage errors when comparing different datasets
 
 **Mean absolute scaled error (MASE)**
 
-> <img src="https://render.githubusercontent.com/render/math?math=MASE = \frac{mean(|y_i - \hat{y}_i|)}{\frac{1}{N-1} \sum_{t=2}^{N} |y_t - y_{t-1}|}">
+> <img src="https://render.githubusercontent.com/render/math?math=\large MASE = \frac{mean(|y_i - \hat{y}_i|)}{\frac{1}{N-1} \sum_{t=2}^{N} |y_t - y_{t-1}|}">
 
 -   scale invariance
 -   symmetric
@@ -70,7 +70,7 @@ Check if a hypothesis is correct. Often referred to as explained variance scores
 
 Describes the variance (of y) which is explained by the model prediction.
 
-> <img src="https://render.githubusercontent.com/render/math?math=R^2 = 1 - \frac{\sum_{i=1}^{N}(y_i - \hat{y}_i)^2}{\sum_{i=1}^{N}(y_i - \bar{y})^2}">
+> <img src="https://render.githubusercontent.com/render/math?math=\large R^2 = 1 - \frac{\sum_{i=1}^{N}(y_i - \hat{y}_i)^2}{\sum_{i=1}^{N}(y_i - \bar{y})^2}">
 
 
 **F-test**
@@ -78,7 +78,7 @@ Describes the variance (of y) which is explained by the model prediction.
 The F-value expresses how much of the model has improved compared to the mean (null hypothesis) given the variance of the model and data.
 The F-test is obtained by
 
-> <img src="https://render.githubusercontent.com/render/math?math=F =  \frac{ N (\bar{\hat{y}} - \bar{y})^2 }{\sum_{i=1}^{N} (\hat{y}_{i} - \bar{\hat{y}})^2 / (N-1)}">
+> <img src="https://render.githubusercontent.com/render/math?math=\large F =  \frac{ N (\bar{\hat{y}} - \bar{y})^2 }{\sum_{i=1}^{N} (\hat{y}_{i} - \bar{\hat{y}})^2 / (N-1)}">
 
 where Y is the set of data points, <img src="https://render.githubusercontent.com/render/math?math=\hat{Y} = \left[ \hat{y}_{i} \right]"> with \(i = 1,.., N\) are a set of predicted points.
 
