@@ -18,7 +18,7 @@
 [Probability Distributions](#Probability-Distributions)
 
 
-<img src="images/overview.jpg" width="1100" />
+<img src="images/overview.jpg" width="1400" />
 
 
 
