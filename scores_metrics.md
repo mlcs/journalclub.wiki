@@ -266,6 +266,14 @@ which is essential the KL-divergence of the distributions.
 
 **Wasserstein metric**
 
+The Wasserstein metric is a metric from Optimal Transport, being able to compare the similarity of two arbitrary probability distributions. The core concept here is transportation: how costly is it to change one probability distribution, so it becomes the other distribution? The more costly this transformation is, the less similar the two distributions are.
+
+<https://victorzhaoblog.wordpress.com/2019/04/13/wasserstein-distance-vs-dynamic-time-warping/>
+
+- Wasserstein metric have recently be applied to time-series. <https://arxiv.org/pdf/1912.05509.pdf>
+- in statistics WM is called earth mover's distance (EMD)
+- computationally expensive method
+- computational methods:  minimum cost flow problem, e.g. the network simplex algorithm
 
 
 **Granger causality**
@@ -288,6 +296,44 @@ useful in forecasting another.
 
 
 
+### Heat Maps
+
+
+**Saliency maps**
+
+Saliency maps quantify the influence of changes of each input value x (i.e., each predictor at each grid point) on changes of the activation of some part p of the NN (could be neurons or final prediction). Thus, we get a map of gradients <img src="https://render.githubusercontent.com/render/math?math=\large \frac{\partial p}{\partial x_{i,j,k}}"> for on predictor p.
+
+- saliency maps have the same dimension as the input
+- no importance measure
+
+
+**Gradient-weighted class-activation maps**
+
+Grad-CAM quantifies the influence of each grid point on the predicted probability of a give class p_k at a given convolutional layer in the network. In other words, at a given depth in the network, Grad-CAM indicates which spatial locations support the pre-diction of the kth class.
+
+- only for classification
+- only for CNNs
+
+
+**Layer-wise relevance propagation (LRP)**
+
+LRP uses the network weights and the neural activations created by the forward-pass to propagate the output back through the network up until the input layer. There we visualize which pixels really contributed to the output. 
+
+The contribution of an input to a particular prediction c is called relevance $R$. The relevance map is obtained by propagating the prediction back to the input space. The basic LRP rule is
+
+> <img src="https://render.githubusercontent.com/render/math?math=\large R_j = \sum_{k} \frac{a_j w_{jk}}{\sum_{j} a_j w_{jk} } R_k">
+
+where a is the activation of neuron j and <img src="https://render.githubusercontent.com/render/math?math=\large w_{jk}"> is the weight between neuron j and k. 
+
+
+<https://towardsdatascience.com/indepth-layer-wise-relevance-propagation-340f95deb1ea>
+
+<img src="images/heatmaps.png" width="400" />
+
+[Uphoff2020]
+
+
+
 
 ## Spatial temporal data
 ---------------------
@@ -305,6 +351,17 @@ with latitude weighting factor
 
 > <img src="https://render.githubusercontent.com/render/math?math=\large L(j) = \frac{\cos(\text{lat}(j))}{\frac{1}{N_\text{lat}} \sum_{j}^{N_\text{lat}} \cos(\text{lat}(j))}"> 
 
+
+***Categorical Performance Diagram***
+
+Representation of 2x2 verification tables whose axes are 1–FAR (false alarm ration)  and H (hit rate). Where
+- hit rate is the ratio of correct forecasts to the number of times this event occurred. Equivalently this statistic can be regarded as the fraction of those occasions when the forecast event occurred on which it was also forecast, and so is also called the probability of detection (POD).
+- FAR is the fraction of “yes” forecasts that turn out to be wrong, or that proportion of the forecast events that fail to materialize. The FAR has a negative orientation, so that smaller values of FAR are to be preferred. The best possible FAR is zero, and the worst possible FAR is one.
+[Wilks2020]
+
+<img src="images/categoricalPerformanceDiagram.png" width="400" />
+
+Categorical Performance Diagram. Each combinations of line represents a performance of one NN. Best performance is defined to be a diagonal line, i.e. having equal tendency to overestimate and underestimate. (Uphof2020)
 
 
 
