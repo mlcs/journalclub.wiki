@@ -7,6 +7,8 @@
 
 [Journal Club 04.09.20: Rasp, Thuerey 2020](#Rasp2020)
 
+[Journal Club 09.09.20: Datasets, benchmarks and scores](#datasets)
+
 ***
 
 
@@ -133,25 +135,34 @@ Ideas how to proceed are:
 - [Rheinwalt2015](https://www.researchgate.net/profile/Aljoscha_Rheinwalt/publication/300285664_Teleconnections_in_Climate_Networks_A_Network-of-Networks_Approach_to_Investigate_the_Influence_of_Sea_Surface_Temperature_Variability_on_Monsoon_Systems/links/59772b83a6fdcc8348b175cd/Teleconnections-in-Climate-Networks-A-Network-of-Networks-Approach-to-Investigate-the-Influence-of-Sea-Surface-Temperature-Variability-on-Monsoon-Systems.pdf)
 
 
+
+<a name="datasets"/>
+
 ## Journal Club 09.09.2020 - Datasets, Benchmarks, Scores and Metrics
 
-Benchmarks (Felix):
-
-<https://www.overleaf.com/8663366341vrwmtgrqrxks>
-
+**Benchmarks:** <https://www.overleaf.com/8663366341vrwmtgrqrxks>
 1. benchmark for algorithms
-- algorithm should not over or underfit 
-- key question with respect to algorithm
+> - algorithm should not over or under fit 
+> - key question (of a scientific domain) with respect to a particular algorithm
 
-2. benchmark for datasets/problem\
-- Properties: domain specific problem, not easily solvable, naive solution is not satisfying, baseline or ground truth
-- key questions in a scientific domain which is closely related to a specific dataset
-- [Uphoff2020] website to store benchmark climate datasets
+2. benchmark for datasets/problem
+> - Properties: domain specific problem, not easily solvable, naive solution is not satisfying, baseline or ground truth
+> - key question of a scientific domain which is closely related to a specific dataset
+> - [Uphoff2020] website to store benchmark climate datasets
 
 
-- Problems/Tasks are benchmarks with respect to datasets or algorithms
-- hierarchical structure: tasks -> datasets/algorithm
-- what is the api/features from the domain scientists (leave the quantifiers open)
-- for us: task with respect to dataset where the new approach should be better than existing methods
-- dimensions: speed and memory, accuracy, scaleability
+- Problems/Tasks are benchmarks which are either related to datasets or algorithms
+- Api/features of the benchmark task should be formulated from the domain scientists (quantitative quantifiers should be left open)
+- In climate science: tasks are usually with respect to dataset where the new approach/model should be better than existing methods
+- Dimensions of quantifiers: computational speed and memory, accuracy, scale ability
+
+**Scores**: [Prediction scores and metrics](scores_metrics)
+- idea to sort metrics or errors by their property, i.e. Markov property for time-series
+- significance tests are only used by statisticians (literature from Alvarez)
+- idea to use relational-databases to sort tasks, datasets, papers and scores (notion.so, airtable)
+
+**Research Ideas**:
+- Formulate: research question, dataset and method
+- think about possible results (hypothesis)
+- make a timeline/plan including bottlenecks
  
