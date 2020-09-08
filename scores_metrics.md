@@ -201,6 +201,8 @@ Idea: Similar to convolution of two signals, i.e. shifting one signal with respe
 
 **Windowed time lagged cross correlations (WTLCC)** are an extension of TLCC where local correlations coefficients are computed for each lag-time which is then plotted as a matrix.
 
+<img src="images/crosscorrelation.png" width="150" /> <img src="images/wtlcc.png" width="400" />
+
 
 
 **Dynamic Time Wrapping (DTW)**
@@ -208,8 +210,9 @@ Idea: Similar to convolution of two signals, i.e. shifting one signal with respe
 DTW computes the path between two signals that minimize the distance between the two signals. DTW computes the euclidean distance at each frame across every other frames to compute the minimum path that will match the two signals.
 
 Properties:
--   deal with signals of different length
--   requires interpolation of missing data
+- deal with signals of different length
+- requires interpolation of missing data
+- DTW can be used for event based time-series as well
 
 <img src="images/dynamicTimeWrapping.JPG" width="300" />
 
@@ -248,6 +251,8 @@ distributions > <img src="https://render.githubusercontent.com/render/math?math=
 > <img src="https://render.githubusercontent.com/render/math?math=\large I (X, Y) = \sum_{x_i, y_i} p(x_i, y_i) \log \left(\frac{p(x_i, y_i)}{p(x_i) p(y_i)}\right)"> 
 
 which is essential the KL-divergence of the distributions.
+
+Estimating the empirical distribution is difficult since empirical distributions can be strongly biased if there is little data. One could also assume a distribution which however needs to be verified. 
 
 <https://elife-asu.github.io/PyInform/timeseries.html>
 
