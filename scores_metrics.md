@@ -105,7 +105,7 @@ Alternative to percentage errors when comparing different datasets
 
 Check if a hypothesis is correct. Often referred to as explained variance scores.
 
-**Coefficient of determination ($R^2$)**
+**Coefficient of determination (R^2)**
 
 Describes the variance (of y) which is explained by the model prediction. 
 
@@ -115,11 +115,11 @@ Describes the variance (of y) which is explained by the model prediction.
 
 **Chi-square test**
 
-Statistical test that measures the significance of the hypothesis given the data. Chi-square is obtained by 
+Statistical test that measures if a hypothesis significantly rejects the null hypothesis. Chi-square is obtained by 
 
 > <img src="https://render.githubusercontent.com/render/math?math=\large \chi^2 = \sum_{i}^{N} \frac{(\hat{y}_i - y_i)^2}{y_i}">
 
-The sum of square errors follows the chi-square distribution if the errors are independent and normally distributed. The probability of the calculated $\chi^2$, $p(\chi^2)$ is called \"p-value\". If the p-value will be larger than the threshold <img src="https://render.githubusercontent.com/render/math?math=\large \alpha">, the hypothesis is significant.
+The sum of square errors follows the chi-square distribution if the errors are independent and normally distributed. The probability of the calculated <img src="https://render.githubusercontent.com/render/math?math=\large\chi^2">, <img src="https://render.githubusercontent.com/render/math?math=\large p(\chi^2)"> is called "p-value". If the p-value is smaller than the threshold <img src="https://render.githubusercontent.com/render/math?math=\large \alpha">, the <img src="https://render.githubusercontent.com/render/math?math=\large\chi^2"> lies within the tail of the distribution. Thus, the null hypothesis can be significantly rejected.
 
 <img src="images/chi_2.png" width="400" />
 
@@ -182,9 +182,9 @@ Caution:
 In climate science and meteorology correlating forecasts directly with observations may give misleadingly high values because of the seasonal
 variations. It is therefore established practice to subtract the climate average from both the forecast and the verification. The anomaly correlation coefficient is obtained by 
 
-> <img src="https://render.githubusercontent.com/render/math?math=\large ACC = \frac{ \sum_{i} (\hat{y}_i - \bar{\hat{y}})(y_i - \bar{y})}{\sqrt{\sum_{i}(\hat{y}_i - \bar{\hat{y}})^2 \sum_{i}(y_i - \bar{y})^2 }}">  
+> <img src="https://render.githubusercontent.com/render/math?math=\large ACC = \frac{ \sum_{i} (\hat{y}_i - \bar{c}_i)(y_i - \bar{c}_i)}{\sqrt{\sum_{i}(\hat{y}_i - \bar{c}_i)^2 \sum_{i}(y_i - \bar{c}_i)^2 }}">  
 
-In case the climate average <img src="https://render.githubusercontent.com/render/math?math=\large \bar{c}"> is known, it often replaces <img src="https://render.githubusercontent.com/render/math?math=\large \bar{\hat{y}} \text{ and } \bar{y}">.
+where <img src="https://render.githubusercontent.com/render/math?math=\large \bar{c}_i"> is the climate average over time. 
 
 <https://www.jma.go.jp/jma/jma-eng/jma-center/nwp/outline2013-nwp/pdf/outline2013_Appendix_A.pdf>
 
