@@ -234,6 +234,11 @@ be quantified by subtracting the angular difference from 1.
 
 
 
+**Granger causality**
+
+Statistical hypothesis test to determine whether one time series is
+useful in forecasting another.
+
 
 ### Information/Entropy measures
 ----------------------------
@@ -265,12 +270,6 @@ Estimating the empirical distribution is difficult since empirical distributions
 **Leave-one out error (LOOE)**
 
 **Bootstrap**
-
-
-**Granger causality**
-
-Statistical hypothesis test to determine whether one time series is
-useful in forecasting another.
 
 
 
