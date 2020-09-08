@@ -261,20 +261,6 @@ which is essential the KL-divergence of the distributions.
 
 **Bootstrap**
 
-### Others
-------
-
-**Wasserstein metric**
-
-The Wasserstein metric is a metric from Optimal Transport, being able to compare the similarity of two arbitrary probability distributions. The core concept here is transportation: how costly is it to change one probability distribution, so it becomes the other distribution? The more costly this transformation is, the less similar the two distributions are.
-
-<https://victorzhaoblog.wordpress.com/2019/04/13/wasserstein-distance-vs-dynamic-time-warping/>
-
-- Wasserstein metric have recently be applied to time-series. <https://arxiv.org/pdf/1912.05509.pdf>
-- in statistics WM is called earth mover's distance (EMD)
-- computationally expensive method
-- computational methods:  minimum cost flow problem, e.g. the network simplex algorithm
-
 
 **Granger causality**
 
@@ -289,10 +275,19 @@ useful in forecasting another.
 -   Euclidian distance (ACC)
 -   correlation maps
 -   density metrics
--   saliency maps: highlights which changes in the input would most
-    affect the output.
--   heat maps: highlights which inputs are most important for the
-    prediction
+
+
+
+### Categorical Performance Diagram
+
+Representation of 2x2 verification tables whose axes are 1–FAR (false alarm ration)  and H (hit rate). Where
+- hit rate is the ratio of correct forecasts to the number of times this event occurred. Equivalently this statistic can be regarded as the fraction of those occasions when the forecast event occurred on which it was also forecast, and so is also called the probability of detection (POD).
+- FAR is the fraction of “yes” forecasts that turn out to be wrong, or that proportion of the forecast events that fail to materialize. The FAR has a negative orientation, so that smaller values of FAR are to be preferred. The best possible FAR is zero, and the worst possible FAR is one.
+[Wilks2020]
+
+<img src="images/categoricalPerformanceDiagram.png" width="500" />
+
+Categorical Performance Diagram. Each combinations of line represents a performance of one NN. Best performance is defined to be a diagonal line, i.e. having equal tendency to overestimate and underestimate. [Uphof2020]
 
 
 
@@ -328,7 +323,7 @@ where a is the activation of neuron j and <img src="https://render.githubusercon
 
 <https://towardsdatascience.com/indepth-layer-wise-relevance-propagation-340f95deb1ea>
 
-<img src="images/heatmaps.png" width="400" />
+<img src="images/heatmaps.png" width="700" />
 
 [Uphoff2020]
 
@@ -337,7 +332,6 @@ where a is the activation of neuron j and <img src="https://render.githubusercon
 
 ## Spatial temporal data
 ---------------------
-
 
 
 **Latitude weighted RMSE**
@@ -350,18 +344,6 @@ different spatial points:
 with latitude weighting factor
 
 > <img src="https://render.githubusercontent.com/render/math?math=\large L(j) = \frac{\cos(\text{lat}(j))}{\frac{1}{N_\text{lat}} \sum_{j}^{N_\text{lat}} \cos(\text{lat}(j))}"> 
-
-
-***Categorical Performance Diagram***
-
-Representation of 2x2 verification tables whose axes are 1–FAR (false alarm ration)  and H (hit rate). Where
-- hit rate is the ratio of correct forecasts to the number of times this event occurred. Equivalently this statistic can be regarded as the fraction of those occasions when the forecast event occurred on which it was also forecast, and so is also called the probability of detection (POD).
-- FAR is the fraction of “yes” forecasts that turn out to be wrong, or that proportion of the forecast events that fail to materialize. The FAR has a negative orientation, so that smaller values of FAR are to be preferred. The best possible FAR is zero, and the worst possible FAR is one.
-[Wilks2020]
-
-<img src="images/categoricalPerformanceDiagram.png" width="400" />
-
-Categorical Performance Diagram. Each combinations of line represents a performance of one NN. Best performance is defined to be a diagonal line, i.e. having equal tendency to overestimate and underestimate. (Uphof2020)
 
 
 
@@ -378,6 +360,15 @@ Categorical Performance Diagram. Each combinations of line represents a performa
 ---------------------
 
 -   KL-divergence
--   Wasserstein metric
 
+**Wasserstein metric**
+
+The Wasserstein metric is a metric from Optimal Transport, being able to compare the similarity of two arbitrary probability distributions. The core concept here is transportation: how costly is it to change one probability distribution, so it becomes the other distribution? The more costly this transformation is, the less similar the two distributions are.
+
+<https://victorzhaoblog.wordpress.com/2019/04/13/wasserstein-distance-vs-dynamic-time-warping/>
+
+- Wasserstein metric have recently be applied to time-series. <https://arxiv.org/pdf/1912.05509.pdf>
+- in statistics WM is called earth mover's distance (EMD)
+- computationally expensive method
+- computational methods:  minimum cost flow problem, e.g. the network simplex algorithm
 
