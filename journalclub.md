@@ -159,6 +159,7 @@ Ideas how to proceed are:
 **Scores**: [Prediction scores and metrics](scores_metrics)
 - idea to sort metrics or errors by their property, i.e. Markov property for time-series
 - significance tests are only used by statisticians (literature from Alvarez)
+- ACC: <img src="https://render.githubusercontent.com/render/math?math=\large \bar{c}_i"> could be inferred from the data by using a bayesian structural model
 - idea to use relational-databases to sort tasks, datasets, papers and scores (notion.so, airtable)
 
 **Research Ideas**:
