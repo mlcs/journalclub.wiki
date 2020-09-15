@@ -1,13 +1,10 @@
 # Journal Clubs
-[Journal Club 01.09.20 - Renard 2019](#Renard2019)
-
-[Journal Club 02.09.20 - Petersik 2020](#Petersik2020)  
-
-[Journal Club 03.09.20 - Rasp 2018](#Rasp2018)
-
-[Journal Club 04.09.20: Rasp, Thuerey 2020](#Rasp2020)
-
-[Journal Club 09.09.20: Datasets, benchmarks and scores](#datasets)
+[Journal Club 01.09.20 - Renard 2019](#Renard2019)\
+[Journal Club 02.09.20 - Petersik 2020](#Petersik2020)\
+[Journal Club 03.09.20 - Rasp 2018](#Rasp2018)\
+[Journal Club 04.09.20: Rasp, Thuerey 2020](#Rasp2020)\
+[Journal Club 09.09.20: Datasets, benchmarks and scores](#datasets)\
+[Journal Club 15.09.20 - Houze 2015: TRMM dataset summary](#Houze2015)
 
 ***
 
@@ -166,4 +163,22 @@ Ideas how to proceed are:
 - Formulate: research question, dataset and method
 - think about possible results (hypothesis)
 - make a timeline/plan including bottlenecks
- 
+
+<a name="Houze2015"/>
+
+## Journal Club 15.09.20 - Houze 2015: The variable nature of convection in the tropics and subtropics A legacy of 16 years of the Tropical Rainfall Measuring Mission satellite
+
+[https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1002/2015RG000488](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1002/2015RG000488)
+
+Summary of precipitation and convection patterns over the globe which are obtained by precipitation radar of the Tropical Rainfall Measuring Mission (TRMM). Convection systems have different types which cannot be viewed as a single kind of entity.  
+
+Discussion:
+- GPM dataset is an extension of the TRMM dataset which reaches further to the poles
+- TRMM dataset includes radar reflectivity which is perfectly correlated to rainfall
+- TRMM dataset on precipitation is thus preprocessed
+- Stratiform and convective clouds are different in their vertical latent heat profile, shallow and tall, respectively
+- Convection systems and thus extreme rain might have different physical origin (DCC or WCC)
+- [Traxl2016](https://aip.scitation.org/doi/10.1063/1.4952963) network in space time grouping extreme events
+- Are extreme rainfall teleconnections different for these convection classes?
+- Idea: Which features in terms of precipitation (e.g. extreme rainfall) corresponds to DCC and WCCs
+- Idea: Scatter plot of p(DCC) and p(WCC) to see cluster and project them to real space instead of comparing maps
