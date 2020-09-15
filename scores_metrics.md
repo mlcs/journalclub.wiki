@@ -159,16 +159,16 @@ Here, we assume model 1 with k_1 number of parameters and model 2 with k_2 numbe
 
 From a probabilistic perspective, the model selection problem is solved by computing the posterior over models,
 
-> <img src="https://render.githubusercontent.com/render/math?math=\large p(m|D) = \frac{p(D|m)p(m)}{\sum_{m} p(m>,D) }">
+> <img src="https://render.githubusercontent.com/render/math?math=\large p(m|D) = \frac{p(D|m)p(m)}{\sum_{m} p(m,D) }">
 
-Thus, the Bayesian model selection requires to maximize the p(m|D). For a uniform prior over the models this is equivalent to maximizing the evidence or marginal likelihood <img src="https://render.githubusercontent.com/render/math?math=\large p(D|m) = \int p(D|\Theta) p(\Theta|m) d\Theta }">. Computing this integral is often intractable and therefore approximated.
+Thus, the Bayesian model selection requires to maximize the p(m|D). For a uniform prior over the models this is equivalent to maximizing the evidence or marginal likelihood <img src="https://render.githubusercontent.com/render/math?math=\large p(D|m) = \int p(D|\Theta) p(\Theta|m)d\Theta"> . Computing this integral is often intractable and therefore approximated.
 
 
 **Bayesian information criterion (BIC)**
 
 One popular approximation is the BIC, which is defined as
 
-> <img src="https://render.githubusercontent.com/render/math?math=\large BIC = \log p(D|\hat{\Theta}) - \frac{d}{2} \log N }">
+> <img src="https://render.githubusercontent.com/render/math?math=\large \text{BIC} = \log p(D|\hat{\Theta}) - \frac{d}{2} \logN ">
 
 where <img src="https://render.githubusercontent.com/render/math?math=\large \hat{\Theta}"> is the maximum likelihood estimation (MLE) of the model and d is the degree of freedom in the model. 
 
@@ -177,7 +177,7 @@ where <img src="https://render.githubusercontent.com/render/math?math=\large \ha
 
 The AIC is a special form of the minimum description length or MDL principle, which characterizes the score for a model in terms of how well it fits the data, minus how complex the model is to define. The AIC is defined as,
 
-> <img src="https://render.githubusercontent.com/render/math?math=\large AIC=\log p(D|\hat{\Theta})-\frac{d} }">
+> <img src="https://render.githubusercontent.com/render/math?math=\large AIC=\log p(D|\hat{\Theta}) - d">
 
 The AIC tends to pick more complex models than the BIC.
 
