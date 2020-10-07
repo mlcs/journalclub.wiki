@@ -1,4 +1,10 @@
 # Journal Clubs
+
+This is a summary of the Machine Learning for Climate Science group journal club. It is mainly intended for internal use but can also be seen as our paper review. Currently (Oct. 2020) our Journal Club takes place every Thuesday at 1 pm.
+
+
+Table of Contents:
+
 [01.09.20 - Renard 2019](#Renard2019)\
 [02.09.20 - Petersik 2020](#Petersik2020)\
 [03.09.20 - Rasp 2018](#Rasp2018)\
@@ -15,7 +21,6 @@
 <a name="Petersik2020"/>
 
 ## Journal Club 1.9.20 - Petersik 2020: Probabilistic forecasting of El Nino using NN Models 
-====================================================================
 
 ENSO forecasting using Gaussian density neural networks (GDNN) and Quantile Regression Neural Networks (QRNN).
 -   GDNNs outperform QRNN because prior assumptions on distribution compensate for small dataset
