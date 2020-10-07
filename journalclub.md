@@ -6,7 +6,7 @@
 [09.09.20: Datasets, benchmarks and scores](#datasets)\
 [15.09.20 - Houze 2015: TRMM dataset summary](#Houze2015)\
 [22.09.20 - Presentation of research ideas](#22.09.20)\
-[28.09.20 - Cross-Equatorial Flow and the Hadley Cell](#28.09.20)\
+[28.09.20 - Talk: Climate Change are we up for the Challenge](#28.09.20)\
 [05.10.20 - Deser et al. (2017) ENSO variability](#05.10.20)
 
 ***
@@ -198,7 +198,7 @@ Felix and Jakob where presenting a set of possible research ideas. Felix idea wa
 
 <a name="28.09.20"/>
 
-## Journal Club 28.09.20 - Cross-Equatorial Flow and the Hadley Cell
+## Journal Club 28.09.20 - Talk: Climate Change are we up for the Challenge
 
 Youtube lecture [Brian Hoskins - Climate Change are we up for the Challenge](https://www.youtube.com/watch?v=fit76ptQBsg)
 
