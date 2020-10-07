@@ -4,9 +4,9 @@
 [03.09.20 - Rasp 2018](#Rasp2018)\
 [04.09.20: Rasp, Thuerey 2020](#Rasp2020)\
 [09.09.20: Datasets, benchmarks and scores](#datasets)\
-[15.09.20 - Houze 2015: TRMM dataset summary](#Houze2015)
-[22.09.20 - Presentation of research ideas](#22.09.20)
-[28.09.20 - Cross-Equatorial Flow and the Hadley Cell](#28.09.20)
+[15.09.20 - Houze 2015: TRMM dataset summary](#Houze2015)\
+[22.09.20 - Presentation of research ideas](#22.09.20)\
+[28.09.20 - Cross-Equatorial Flow and the Hadley Cell](#28.09.20)\
 [05.10.20 - Deser et al. (2017) ENSO variability](#05.10.20)
 
 ***
