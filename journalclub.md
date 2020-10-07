@@ -5,12 +5,12 @@ This is a summary of the Machine Learning for Climate Science group journal club
 
 **Table of Contents:**
 
-[01.09.20 - Renard 2019](#Renard2019)\
-[02.09.20 - Petersik 2020](#Petersik2020)\
-[03.09.20 - Rasp 2018](#Rasp2018)\
-[04.09.20: Rasp, Thuerey 2020](#Rasp2020)\
-[09.09.20: Datasets, benchmarks and scores](#datasets)\
-[15.09.20 - Houze 2015: TRMM dataset summary](#Houze2015)\
+[01.09.20 - Petersik et al. (2020) Probabilistic ENSO Forecasting](#01.09.20)\
+[02.09.20 - Renard et al. (2019) Hidden Climate Indices for Floodings](#02.09.20)\
+[03.09.20 - Rasp et al. (2018) NN for learning subgrid proecesses](#03.09.20)\
+[04.09.20 - Rasp et al. (2020) Data-driven medium range weather forecasting](#04.09.20)\
+[09.09.20 - Datasets, benchmarks and scores](#09.09.20)\
+[15.09.20 - Houze et al. (2015) TRMM dataset summary](#15.09.20)\
 [22.09.20 - Presentation of research ideas](#22.09.20)\
 [28.09.20 - Talk: Climate Change are we up for the Challenge](#28.09.20)\
 [05.10.20 - Deser et al. (2017) ENSO variability](#05.10.20)
@@ -18,7 +18,7 @@ This is a summary of the Machine Learning for Climate Science group journal club
 ***
 
 
-<a name="Petersik2020"/>
+<a name="01.09.20"/>
 
 ## Journal Club 1.9.20 - Petersik 2020: Probabilistic forecasting of El Nino using NN Models 
 
@@ -54,7 +54,7 @@ Questions and Critics:
 -   La nina is usually better predicted than El nino, which is in contrast to Fig. 2
 
 
-<a name="Renard2019"/>
+<a name="02.09.20"/>
 
 ## Journal Club 2.9.20 - Renard 2019: Hidden Climate Indices from Occurances of Hydrologic Extremes 
 
@@ -87,7 +87,7 @@ Discussion:
 -   extreme value distributions: maximum of each block in a time series (used in hydrology for the worst floods)
 
 
-<a name="Rasp2018"/>
+<a name="03.09.20"/>
 
 ## Journal Club 3.9.20 - Rasp 2018: Deep learning to represent subgrid processes in climate models
 
@@ -113,7 +113,7 @@ The computational expensive cloud resolving model, SPCAM, is surrogated by train
 -   related work: intra day extreme precipitation [Mishra 2018](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018GL078689)
 
 
-<a name="Rasp2020"/>
+<a name="04.09.20"/>
 
 ## Journal Club 04.09.20 - Rasp, Thuerey 2020: Purely data-driven medium-range weather forecasting achieves comparable skill to physical models at similar resolution
 
@@ -141,7 +141,7 @@ Ideas how to proceed are:
 
 
 
-<a name="datasets"/>
+<a name="09.09.20"/>
 
 ## Journal Club 09.09.2020 - Datasets, Benchmarks, Scores and Metrics
 
@@ -172,7 +172,7 @@ Ideas how to proceed are:
 - think about possible results (hypothesis)
 - make a timeline/plan including bottlenecks
 
-<a name="Houze2015"/>
+<a name="15.09.20"/>
 
 ## Journal Club 15.09.20 - Houze 2015: The variable nature of convection in the tropics and subtropics A legacy of 16 years of the Tropical Rainfall Measuring Mission satellite
 
