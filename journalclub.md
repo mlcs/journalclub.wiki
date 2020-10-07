@@ -182,3 +182,53 @@ Discussion:
 - Are extreme rainfall teleconnections different for these convection classes?
 - Idea: Which features in terms of precipitation (e.g. extreme rainfall) corresponds to DCC and WCCs
 - Idea: Scatter plot of p(DCC) and p(WCC) to see cluster and project them to real space instead of comparing maps
+
+
+
+## Journal Club 22.09.20: Presenting Research Ideas
+
+Felix and Jakob where presenting a set of possible research ideas. Felix idea was related to the global monsoon and Jakobs idea was related to ENSO complexity prediction.
+
+
+
+## Journal Club 28.09.20 - Cross-Equatorial Flow and the Hadley Cell
+
+Youtube lecture [Brian Hoskins - Climate Change are we up for the Challenge](https://www.youtube.com/watch?v=fit76ptQBsg)
+
+Notes:
+- the earth without an atmosphere has temperature of -18 
+- with greenhouse gases its 15 degree. The greenhouse gases are water vapour, carbon dioxide, methane
+- Carbon dioxide measurements:
+	> - 100t of CO_2 emitted now (2016)
+	> - in 1000 years without any more emission 15 - 40 t will remain
+- Global warming is not equally distributed, Northern hemishpere is stronger affected
+- sea level change due to ice melting and water expansion
+- no sea ice in summer in the mid century
+- warmer atmosphere can hold more water thus, the number of extreme rain events increase (Clausius–Clapeyron relation)
+- cyclons become stronger because warmer oceans give more energy to the winds
+- Projections to the future 2081 - 2100 by 4 degree rise of GST (IPCC 2013)
+	> - 11 degrees warmer over the landmass in the Northern Hemisphere 
+	> - land ocean contrast would yield to new weather
+	> - 1 m rise of water level
+	> - Oceans change pH value
+- Compensating Methods:
+	> - Getting CO2 out of atmosphere
+	> - Geoengineering
+- Mitigation
+	> - area under the curve as budget\\
+- Challenge to society and politics
+	> - Can we look beyond our own group
+	> - CAn we look beyond the short term 
+- Number/Measure for communication, number of aircondition, max temperatures
+	
+
+## Journal Club 05.10.20 - Deser et al. 2017  
+
+[https://doi.org/10.1175/JCLI-D-16-0844.1](https://doi.org/10.1175/JCLI-D-16-0844.1)
+
+Jakob S. presented the paper [Presentation Deser (2017)](files/deser_2017.pdf "Presentation Deser (2017)")
+
+Discussion:
+- averaging already the DJF months loses a lot of information about the variability
+- the assumption of interchangable ENSOs is not necessarely true and should be tested
+- constructing all possible pairs of El Ninos and La Ninas and sample from them would possibly give a larger uncertainty (this would go beyond the interchangable ENSO) 
