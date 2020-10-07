@@ -188,15 +188,16 @@ Discussion:
 
 
 
+<a name="22.09.20"/>
 
-<a name="22.09.20"/>\
 ## Journal Club 22.09.20: Presenting Research Ideas
 
 Felix and Jakob where presenting a set of possible research ideas. Felix idea was related to the global monsoon and Jakobs idea was related to ENSO complexity prediction.
 
 
 
-<a name="28.09.20"/>\
+<a name="28.09.20"/>
+
 ## Journal Club 28.09.20 - Cross-Equatorial Flow and the Hadley Cell
 
 Youtube lecture [Brian Hoskins - Climate Change are we up for the Challenge](https://www.youtube.com/watch?v=fit76ptQBsg)
@@ -229,7 +230,8 @@ Notes:
 	
 
 
-<a name="05.10.20"/>\
+<a name="05.10.20"/>
+
 ## Journal Club 05.10.20 - Deser et al. 2017  
 
 [https://doi.org/10.1175/JCLI-D-16-0844.1](https://doi.org/10.1175/JCLI-D-16-0844.1)
