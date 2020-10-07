@@ -3,7 +3,7 @@
 This is a summary of the Machine Learning for Climate Science group journal club. It is mainly intended for internal use but can also be seen as our paper review. Currently (Oct. 2020) our Journal Club takes place every Thuesday at 1 pm.
 
 
-Table of Contents:
+**Table of Contents:**
 
 [01.09.20 - Renard 2019](#Renard2019)\
 [02.09.20 - Petersik 2020](#Petersik2020)\
