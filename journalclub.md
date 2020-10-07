@@ -1,10 +1,13 @@
 # Journal Clubs
-[Journal Club 01.09.20 - Renard 2019](#Renard2019)\
-[Journal Club 02.09.20 - Petersik 2020](#Petersik2020)\
-[Journal Club 03.09.20 - Rasp 2018](#Rasp2018)\
-[Journal Club 04.09.20: Rasp, Thuerey 2020](#Rasp2020)\
-[Journal Club 09.09.20: Datasets, benchmarks and scores](#datasets)\
-[Journal Club 15.09.20 - Houze 2015: TRMM dataset summary](#Houze2015)
+[01.09.20 - Renard 2019](#Renard2019)\
+[02.09.20 - Petersik 2020](#Petersik2020)\
+[03.09.20 - Rasp 2018](#Rasp2018)\
+[04.09.20: Rasp, Thuerey 2020](#Rasp2020)\
+[09.09.20: Datasets, benchmarks and scores](#datasets)\
+[15.09.20 - Houze 2015: TRMM dataset summary](#Houze2015)
+[22.09.20 - Presentation of research ideas](#22.09.20)
+[28.09.20 - Cross-Equatorial Flow and the Hadley Cell](#28.09.20)
+[05.10.20 - Deser et al. (2017) ENSO variability](#05.10.20)
 
 ***
 
@@ -185,12 +188,15 @@ Discussion:
 
 
 
+
+<a name="22.09.20"/>\
 ## Journal Club 22.09.20: Presenting Research Ideas
 
 Felix and Jakob where presenting a set of possible research ideas. Felix idea was related to the global monsoon and Jakobs idea was related to ENSO complexity prediction.
 
 
 
+<a name="28.09.20"/>\
 ## Journal Club 28.09.20 - Cross-Equatorial Flow and the Hadley Cell
 
 Youtube lecture [Brian Hoskins - Climate Change are we up for the Challenge](https://www.youtube.com/watch?v=fit76ptQBsg)
@@ -222,6 +228,8 @@ Notes:
 - Number/Measure for communication, number of aircondition, max temperatures
 	
 
+
+<a name="05.10.20"/>\
 ## Journal Club 05.10.20 - Deser et al. 2017  
 
 [https://doi.org/10.1175/JCLI-D-16-0844.1](https://doi.org/10.1175/JCLI-D-16-0844.1)
