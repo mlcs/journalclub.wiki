@@ -14,6 +14,7 @@ This is a summary of the Machine Learning for Climate Science group journal club
 [22.09.20 - Presentation of research ideas](#22.09.20)\
 [28.09.20 - Talk: Climate Change are we up for the Challenge](#28.09.20)\
 [05.10.20 - Deser et al. (2017) ENSO variability](#05.10.20)
+[13.10.20 - Schneider et al. (2014) Migrations and dynamics of the intertropical convergence zone](#13.10.20)
 
 ***
 
@@ -247,3 +248,33 @@ Discussion:
 - averaging already the DJF months loses a lot of information about the variability
 - the assumption of interchangable ENSOs is not necessarely true and should be tested
 - constructing all possible pairs of El Ninos and La Ninas and sample from them would possibly give a larger uncertainty (this would go beyond the interchangable ENSO) 
+
+
+
+<a name="13.10.20"/>
+
+## Journal Club 13.10.20 - Schneider (2014) Migrations and dynamics of the intertropical convergence zone
+
+[Schneider 2014](http://www.nature.com/doifinder/10.1038/nature13636)
+
+Presentation by Lea:
+- Give a definition of ITCZ 
+- analysis of ITCZ migrates to warmer hemisphere
+- energy flux are weak near the ITCZ
+- definition of ITCZ by divergence of moist energy flux
+- anual changes of ITCZ in the Indian Ocean is much stronger than in the Pacific and Antlantic which can't be explained by the energy flux
+- ITCZ is found where the energy flux changes sign  
+- moist static energy: the heat released by a air parcel when moved from some height to the upper atmosphere, i.e. the heat released when water vapour condensates (indicator of water vapour in an air parcel)
+- model of div F = S - F - O 
+> - O, F, S are measured 
+- this allows to obtain the energy flux equator = ITCZ 
+- northern shifted ITCZ over Pacific and Atlantic is due to the AMOC
+- in the Indian Ocean the monsoon is likely to have an impact on ITCZ position
+- From La Nina to El Nino the ITCZ moves southwards which is counter intuitive
+> - explanation from ocean uptake which significantly decreases
+- greenhouse warming in the Northern Hemisphere is stronger than in the Southern Hemisphere which leads to a movement of ITCZ to the NH
+
+Discussion:
+- moist static energy heat flux is obtained by an weighted integral of the wind fields over the pressure (weighted by the value of moist energy values) 
+- the ITCZ influences the monsoon, its likely not the other way around
+- the second maxima of precipitation south of the Equator in the Indian Ocean in JJA might be interesting to observe (Fig. 2 b)
