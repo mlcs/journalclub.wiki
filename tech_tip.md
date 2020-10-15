@@ -23,7 +23,7 @@ If you want to use python on the virtual machine you should create your own virt
 
 Then you have to source the environment to use it. It's best to add the following lines to your .bashrc
 
-> source /home/BENUTZER/python-test/bin/activate 
+> source /home/BENUTZER/python-test/bin/activate\ 
 > alias pip=/home/BENUTZER/python-test/bin/pip
 
 If you now rescource your bashrc you will automatically use your own python environment and pip as well.
