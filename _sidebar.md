@@ -4,6 +4,8 @@
 
 [How to use Github wiki](howToWiki)
 
+[Tech-tips](#tech_tip)
+
 [Journal Club](journalclub)
 
 [Group Meetings](group_meetings)
