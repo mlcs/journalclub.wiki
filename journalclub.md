@@ -13,8 +13,10 @@ This is a summary of the Machine Learning for Climate Science group journal club
 [15.09.20 - Houze et al. (2015) TRMM dataset summary](#15.09.20)\
 [22.09.20 - Presentation of research ideas](#22.09.20)\
 [28.09.20 - Talk: Climate Change are we up for the Challenge](#28.09.20)\
-[05.10.20 - Deser et al. (2017) ENSO variability](#05.10.20)
-[13.10.20 - Schneider et al. (2014) Migrations and dynamics of the intertropical convergence zone](#13.10.20)
+[05.10.20 - Deser et al. (2017) ENSO variability](#05.10.20)\
+[13.10.20 - Schneider et al. (2014) Migrations and dynamics of the intertropical convergence zone](#13.10.20)\
+[27.10.20 - Papagiannopoulou (2018) Global hydro-climatic biomes identified via multitask learning](#27.10.20) 
+
 
 ***
 
@@ -278,3 +280,18 @@ Discussion:
 - moist static energy heat flux is obtained by an weighted integral of the wind fields over the pressure (weighted by the value of moist energy values) 
 - the ITCZ influences the monsoon, its likely not the other way around
 - the second maxima of precipitation south of the Equator in the Indian Ocean in JJA might be interesting to observe (Fig. 2 b)
+
+
+<a name="27.10.20"/>
+
+## Journal Club 27.10.20 - Papagiannopoulou (2018) Global hydro-climatic biomes identified via multitask learning 
+
+The paper by [Papagiannopoulou 2018](https://doi.org/10.5194/gmd-11-4139-2018) was presented by Markus:
+
+Aim: develope data driven approach to quantify the response of vegetation to local climate variables
+
+Discussion:
+- comparing granger causalities (like in Fig. 3) should be done using some statistical test
+- including climate features in the multi task learning  model increases prediction stronger than in the single task learning model
+- log scale for precipitation in the scatter plot would be better
+- this method is well suited for high dimensional input clustering where standard methods, e.g. k-means, etc. are weak
