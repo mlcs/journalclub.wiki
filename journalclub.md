@@ -286,7 +286,10 @@ Discussion:
 
 ## Journal Club 27.10.20 - Papagiannopoulou (2018) Global hydro-climatic biomes identified via multitask learning 
 
-The paper by [Papagiannopoulou 2018](https://doi.org/10.5194/gmd-11-4139-2018) was presented by Markus:
+[Papagiannopoulou 2018](https://doi.org/10.5194/gmd-11-4139-2018)
+
+Markus D. presented the paper [Presentation](files/papagiannopolou_2018.pdf "Presentation papagiannopolou (2018)"):
+
 
 Aim: develope data driven approach to quantify the response of vegetation to local climate variables
 
