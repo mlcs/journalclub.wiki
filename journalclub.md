@@ -15,7 +15,8 @@ This is a summary of the Machine Learning for Climate Science group journal club
 [28.09.20 - Talk: Climate Change are we up for the Challenge](#28.09.20)\
 [05.10.20 - Deser et al. (2017) ENSO variability](#05.10.20)\
 [13.10.20 - Schneider et al. (2014) Migrations and dynamics of the intertropical convergence zone](#13.10.20)\
-[27.10.20 - Papagiannopoulou (2018) Global hydro-climatic biomes identified via multitask learning](#27.10.20) 
+[27.10.20 - Papagiannopoulou (2018) Global hydro-climatic biomes identified via multitask learning](#27.10.20)\
+[28.10.20 - Ding (2005) Circumglobal Teleconnection in the Northern Hemisphere Summer](#28.10.20)
 
 
 ***
@@ -298,3 +299,30 @@ Discussion:
 - including climate features in the multi task learning  model increases prediction stronger than in the single task learning model
 - log scale for precipitation in the scatter plot would be better
 - this method is well suited for high dimensional input clustering where standard methods, e.g. k-means, etc. are weak
+
+
+
+<a name="28.10.20"/>
+
+## Journal Club 28.10.20 - Ding (2005) Circumglobal Teleconnection in the Northern Hemisphere Summer
+
+[Ding 2005](https://doi.org/10.1175/JCLI3473.1)
+
+Felix S. presented the paper [presentation](files/ding_2005.pdf "Presentation Ding (2005)"):
+
+Ding and Wang show evidence that teleconnections in the Northern Hemisphere are linked with each other during boreal summer and on interannual variability. They term this connection as circumglobal teleconnection (CGT) pattern.
+- geopotential height: the height of one particular pressure, this is an intuitive variable for atmospheric flow 
+- teleconnections their definition: relationship in the low-frequency variability by studying EOFs and look at their spatial regions
+- circumglobal teleconnection is defined by positive correlation of maximum standard deviation of geopotential height, the maximum over india is used as an index CGTI
+- the second EOF of geopotential height shows hight correlation to the CGT
+- CGTI is correlaed to Indian Summer Monsoon but not to ENSO, the correlation between CGTI and ENSO is via ISM 
+- two scenarios qualitatively explain the CGT:
+> 1. anomaly height due to monsoon is transported by rossby waves
+> 2. anomalous height above europe which is transported by rossby wave which gives a height above india
+
+
+Discussion:
+- connection between teleconnections defined as low-frequency variability of EOFs and climate network teleconnections is not fully clear [paper by Donges]
+>- fuzzy network teleconnections may be similar to EOF teleconnections
+>- both definitions are based on the correlation matrix
+- CGT definition has got rising attention in 2020
