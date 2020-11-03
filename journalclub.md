@@ -16,7 +16,8 @@ This is a summary of the Machine Learning for Climate Science group journal club
 [05.10.20 - Deser et al. (2017) ENSO variability](#05.10.20)\
 [13.10.20 - Schneider et al. (2014) Migrations and dynamics of the intertropical convergence zone](#13.10.20)\
 [27.10.20 - Papagiannopoulou (2018) Global hydro-climatic biomes identified via multitask learning](#27.10.20)\
-[28.10.20 - Ding (2005) Circumglobal Teleconnection in the Northern Hemisphere Summer](#28.10.20)
+[28.10.20 - Ding (2005) Circumglobal Teleconnection in the Northern Hemisphere Summer](#28.10.20)\
+[03.11.20 - Hoskins (2020) The detailed dynamics of the June–August Hadley Cell](#03.11.20)
 
 
 ***
@@ -326,3 +327,26 @@ Discussion:
 >- fuzzy network teleconnections may be similar to EOF teleconnections
 >- both definitions are based on the correlation matrix
 - CGT definition has got rising attention in 2020
+
+
+<a name="03.11.20"/>
+
+## Journal Club 03.11.20 - Hoskins (2020) The detailed dynamics of the June–August Hadley Cell 
+
+The paper [Hoskins 2020](DOI: 10.1002/qj.3702) was presented by Bedartha G.
+
+Summary: \
+Hoskins et al. examine the hadley cell in JJA by observing the angular momentum and vorticity. They show,that that tropical convections and meridianal circulations drive the Hadley Cell movement. Thus, the main contribution to the summer (JJA) hadley cell is from the Indian Ocean and the west Pacific. Equatorial air movement from southern to northern Hemisphere occurs in filaments in the upper troposphere. 
+
+
+Observation variables:
+- angular momentum
+- absolute vorticity: vorticity with added earths rotation
+- potential vorticity: vorticity on an isotropic surface
+
+
+Take home message:
+- hadley cell in summer is really only one
+- hadley cell is not at all even around the globe (longitudes)
+- vorticity is strongly related to convection
+
