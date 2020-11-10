@@ -1,6 +1,6 @@
 # Journal Clubs
 
-This is a summary of the Machine Learning for Climate Science group journal club. It is mainly intended for internal use but can also be seen as our paper review. Currently (Oct. 2020) our Journal Club takes place every Thuesday at 1 pm.
+This is a summary of the Machine Learning for Climate Science group journal club. It is mainly intended for internal use but can also be seen as our paper review. Currently (Oct. 2020) our Journal Club takes place every Tuesday at 1 pm.
 
 
 **Table of Contents:**
