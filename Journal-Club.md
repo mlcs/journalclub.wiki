@@ -2,17 +2,17 @@
 
 This is a summary of the Machine Learning for Climate Science group journal club. It is mainly intended for internal use but can also be seen as our paper review. Currently our Journal Club takes place every Tuesday at 1 pm CEST. Since beginnning of November, it is done entirely online on Zoom:
 
-**Topic:** MLCS Journal Club 
-**Time:** Tuesdays, 1 pm CEST 
-**Join Zoom Meeting:** https://zoom.us/j/93600491273 
-**Meeting ID:** 936 0049 1273 
+**Topic:** MLCS Journal Club  
+**Time:** Tuesdays, 1 pm CEST  
+**Join Zoom Meeting:** https://zoom.us/j/93600491273  
+**Meeting ID:** 936 0049 1273  
 
 ## Upcoming
-[DiNezio et al., Sci Adv, 2020](https://dx.doi.org/10.1126/sciadv.aay7684) to be presented by Jakob S.
-[Wang, Chen, Liu, Sci Adv, 2019](https://dx.doi.org/10.1126/sciadv.aax0220) to be presented by Felix S.
-[Pante, Knippertz, Nature Comms, 2020](https://doi.org/10.1038/s41467-019-11081-4) to be presented by Lea E.
-[Yang et al., Environ Res Lett, 2019](https://doi.org/10.1088/1748-9326/ab5c6f) to be presented by Markus D.
-[Hegerl et al., Environ Res Lett, 2019](https://doi.org/10.1088/1748-9326/ab4557) to be presented by Bedartha G.
+[DiNezio et al., Sci Adv, 2020](https://dx.doi.org/10.1126/sciadv.aay7684) to be presented by Jakob S.  
+[Wang, Chen, Liu, Sci Adv, 2019](https://dx.doi.org/10.1126/sciadv.aax0220) to be presented by Felix S.  
+[Pante, Knippertz, Nature Comms, 2020](https://doi.org/10.1038/s41467-019-11081-4) to be presented by Lea E.  
+[Yang et al., Environ Res Lett, 2019](https://doi.org/10.1088/1748-9326/ab5c6f) to be presented by Markus D.  
+[Hegerl et al., Environ Res Lett, 2019](https://doi.org/10.1088/1748-9326/ab4557) to be presented by Bedartha G.  
 
 
 ## Past meetings
