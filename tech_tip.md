@@ -29,3 +29,14 @@ Then you have to source the environment to use it. It's best to add the followin
 
 If you now rescource your bashrc you will automatically use your own python environment and pip as well.
 
+## Slurm commands
+
+[Slurm wiki page](https://gitlab.mlcloud.uni-tuebingen.de/doku/public/-/wikis/Slurm)
+
+
+
+Get partitions and their specifications:
+> `sinfo`
+
+Check SLURM queue:
+> `squeue -a`
