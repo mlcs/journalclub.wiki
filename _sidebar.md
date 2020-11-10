@@ -6,7 +6,7 @@
 
 [Tech-tips](tech_tip)
 
-[Journal Club](journalclub)
+[Journal Club](Journal-Club)
 
 [Group Meetings](group_meetings)
 
