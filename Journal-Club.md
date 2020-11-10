@@ -10,8 +10,6 @@ This is a summary of the [Machine Learning for Climate Science](https://mlcs.git
 ***
 
 ## Upcoming
-+ **10 November 2020**  
-[DiNezio et al., Sci Adv, 2020](https://dx.doi.org/10.1126/sciadv.aay7684) to be presented by Jakob S.  
 + **17 November 2020**  
 [Wang, Chen, Liu, Sci Adv, 2019](https://dx.doi.org/10.1126/sciadv.aax0220) to be presented by Felix S.  
 + **24 November 2020**  
@@ -38,6 +36,7 @@ This is a summary of the [Machine Learning for Climate Science](https://mlcs.git
 [27.10.20 - Papagiannopoulou (2018) Global hydro-climatic biomes identified via multitask learning](#27.10.20)\
 [28.10.20 - Ding (2005) Circumglobal Teleconnection in the Northern Hemisphere Summer](#28.10.20)\
 [03.11.20 - Hoskins (2020) The detailed dynamics of the June–August Hadley Cell](#03.11.20)
+[10.11.20 - DiNezio (2020) Emergence of an equatorial mode in the Indian Ocean](#10.11.20)
 
 
 ***
@@ -375,43 +374,45 @@ Take home message:
 
 ## Journal Club 10.11.20 - DiNezio (2020) Emergence of an equatorial mode in the Indian Ocean
 
+[DiNezio et al., Sci Adv, 2020](https://dx.doi.org/10.1126/sciadv.aay7684) to be presented by Jakob S.  
  
-The paper [DiNizio 2020](DOI: 10.1126/sciadv.aay7684) was presented by Jakob S. [(presentation)](files/DiNezio_2020.pdf "Presentation DiNezio (2020)")
+The presentation can be found [here](files/DiNezio_2020.pdf "Presentation DiNezio (2020)").
 
+**Summary:**
 
-Methods:
+> Methods:
+> 
+> - Numerical simulations of past and future climate changes
+> - Coupled Model Intercomparison Project 5 (CMIP5) run under "buisness as usual" high emission scenario
+> > Only some models get the SST gradient changes in the IO correct
+> - Analyze simulations of the Last Glacial Maximum (LGM) around 21000 years ago (CESM1)
+> 
+> 
+> Results:
+> 
+> - IO normal conditions become more similar to the Pacific and Atlantic with westerly winds and shallower thermocline in the eastern IO
+> - CMIP5 models predict increasing westerly winds with GHG
+> - Under greenhouse warming and LGM the SST variability increases in the eastern equatorial IO (EEIO) 
+> - This could lead to EEIO mode like in Atlantic and Pacific
+> - Causation of the EEIO mode:
+> > 1. Equatorial winds become more easterly
+> > 2. Increased upwelling and eastward shoaling thermocline in JAS
+> > 3. Self enhancing effect known as Bjerknes atmospheric-oceanic feedback
+> > -> Development of SSTAs in EEIO in Aug-Sep-Oct months
+> - EEIO SST variablity is destingued from IOD, which is shown by disabled ENSO and IOD mode in LGM sim.
+> > (disable ENSO and IOD means setting Nino3.4 and IOD index to climatology)
+> - EEIO mode also shows the negative/cold phase 
+> 
+> 
+> Impacts for the second half of the century:
+> 
+> - equatorial mode would drive rainfall variability with stronger amplitude
+> - rainfall deficits (droughts) over the Horn of Africa as well as Southern India
+> - increased rainfall over Indonesia and Northern Australia
+> - so far IOD had not as strong impacts because of its strength
+> - CMIP5 predict 2-4 equatorial IO modes per decade
 
-- Numerical simulations of past and future climate changes
-- Coupled Model Intercomparison Project 5 (CMIP5) run under "buisness as usual" high emission scenario
-> Only some models get the SST gradient changes in the IO correct
-- Analyze simulations of the Last Glacial Maximum (LGM) around 21000 years ago (CESM1)
-
-
-Results:
-
-- IO normal conditions become more similar to the Pacific and Atlantic with westerly winds and shallower thermocline in the eastern IO
-- CMIP5 models predict increasing westerly winds with GHG
-- Under greenhouse warming and LGM the SST variability increases in the eastern equatorial IO (EEIO) 
-- This could lead to EEIO mode like in Atlantic and Pacific
-- Causation of the EEIO mode:
-> 1. Equatorial winds become more easterly
-> 2. Increased upwelling and eastward shoaling thermocline in JAS
-> 3. Self enhancing effect known as Bjerknes atmospheric-oceanic feedback
-> -> Development of SSTAs in EEIO in Aug-Sep-Oct months
-- EEIO SST variablity is destingued from IOD, which is shown by disabled ENSO and IOD mode in LGM sim.
-> (disable ENSO and IOD means setting Nino3.4 and IOD index to climatology)
-- EEIO mode also shows the negative/cold phase 
-
-
-Impacts for the second half of the century:
-
-- equatorial mode would drive rainfall variability with stronger amplitude
-- rainfall deficits (droughts) over the Horn of Africa as well as Southern India
-- increased rainfall over Indonesia and Northern Australia
-- so far IOD had not as strong impacts because of its strength
-- CMIP5 predict 2-4 equatorial IO modes per decade
-
-Discussion:
+**Discussion:**
 - Why do only some CMIP5 models show this equatorial mode emergence?
 - Is there some reason for this deviation?
 - Given the CMIP5 models how likely would such an equatorial mode emerge? What are the uncertainties?
