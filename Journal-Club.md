@@ -1,3 +1,5 @@
+# Journal Club   Machine Learning in Climate Science
+
 This is a summary of the Machine Learning for Climate Science group journal club. It is mainly intended for internal use but can also be seen as our paper review. Currently our Journal Club takes place every Tuesday at 1 pm CEST. Since beginnning of November, it is done entirely online on Zoom:
 
 **Topic:** MLCS Journal Club 
