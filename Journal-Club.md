@@ -18,7 +18,7 @@ This is a summary of the [Machine Learning for Climate Science](https://mlcs.git
 [Pante, Knippertz, Nature Comms, 2020](https://doi.org/10.1038/s41467-019-11081-4) to be presented by Lea E.  
 + **1 December 2020**  
 [Yang et al., Environ Res Lett, 2019](https://doi.org/10.1088/1748-9326/ab5c6f) to be presented by Markus D.  
-+ **8 November 2020**  
++ **8 December 2020**  
 [Hegerl et al., Environ Res Lett, 2019](https://doi.org/10.1088/1748-9326/ab4557) to be presented by Bedartha G.  
 
 ***
