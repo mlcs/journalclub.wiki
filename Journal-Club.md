@@ -1,9 +1,29 @@
-# Journal Clubs
+# Journal Club   Machine Learning in Climate Science
 
-This is a summary of the Machine Learning for Climate Science group journal club. It is mainly intended for internal use but can also be seen as our paper review. Currently (Oct. 2020) our Journal Club takes place every Thuesday at 1 pm.
+This is a summary of the [Machine Learning for Climate Science](https://mlcs.github.io) group journal club. It is mainly intended for internal use but can also be seen as our paper review. Currently our Journal Club takes place every Tuesday at 1 pm CEST. Since beginnning of November, it is done entirely online on Zoom:
 
+**Topic:** MLCS Journal Club  
+**Time:** Tuesdays, 1 pm CEST  
+**Join Zoom Meeting:** https://zoom.us/j/93600491273  
+**Meeting ID:** 936 0049 1273  
 
-**Table of Contents:**
+***
+
+## Upcoming
++ **10 November 2020**  
+[DiNezio et al., Sci Adv, 2020](https://dx.doi.org/10.1126/sciadv.aay7684) to be presented by Jakob S.  
++ **17 November 2020**  
+[Wang, Chen, Liu, Sci Adv, 2019](https://dx.doi.org/10.1126/sciadv.aax0220) to be presented by Felix S.  
++ **24 November 2020**  
+[Pante, Knippertz, Nature Comms, 2020](https://doi.org/10.1038/s41467-019-11081-4) to be presented by Lea E.  
++ **1 December 2020**  
+[Yang et al., Environ Res Lett, 2019](https://doi.org/10.1088/1748-9326/ab5c6f) to be presented by Markus D.  
++ **8 December 2020**  
+[Hegerl et al., Environ Res Lett, 2019](https://doi.org/10.1088/1748-9326/ab4557) to be presented by Bedartha G.  
+
+***
+
+## Past meetings
 
 [01.09.20 - Petersik et al. (2020) Probabilistic ENSO Forecasting](#01.09.20)\
 [02.09.20 - Renard et al. (2019) Hidden Climate Indices for Floodings](#02.09.20)\
