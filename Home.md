@@ -1,4 +1,4 @@
-![MLCS-Logo](/img/mlcs_logo_small.png){: .center-block :}
+![MLCS-Logo](/mlcs_logo_small.png)
 
 In this Wiki we summarize all important information in the group including paper summaries, videos, etc.
 Feel free to add or change the content.
@@ -13,4 +13,4 @@ Feel free to add or change the content.
 
 
 ***
-![mlcs-logo](https://raw.githubusercontent.com/mlcs/journalclub/master/mlcs_logo_small.png)
+![mlcs-logo](https://raw.githubusercontent.com/mlcs/journalclub/master/mlcs_logo_small.png){: .center-block :}
