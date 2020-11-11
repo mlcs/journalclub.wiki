@@ -8,6 +8,6 @@
 
 [Journal Club](Journal-Club)
 
-[Group Meetings](Gourp-Meeting)
+[Group Meetings](Group-Meeting)
 
 [Prediction scores and metrics](scores_metrics)
