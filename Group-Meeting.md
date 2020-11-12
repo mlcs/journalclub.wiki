@@ -18,7 +18,7 @@ Thomas Gläßle will present Gaussian Processes for parameter estimation of part
 TBA
 + **4 December 2020**  
 TBA
-+ **11 December 2020**
++ **11 December 2020**  
 Matthias Karlbauer - TBA
 + **18 December 2020**  
 TBA
