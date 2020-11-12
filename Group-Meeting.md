@@ -14,6 +14,14 @@ This is a brief summary of the [Machine Learning for Climate Science](https://ml
 Some results by Markus D, and Lea E. 
 + **20 November 2020**
 Thomas Gläßle will present Gaussian Processes for parameter estimation of partial differential equations [(Rai 2019)](https://doi.org/10.1007/s00477-019-01709-8)
++ **27 November 2020**  
+TBA
++ **4 December 2020**  
+TBA
++ **11 December 2020**
+Matthias Karlbauer - TBA
++ **18 December 2020**
+TBA
 
 ***
 
