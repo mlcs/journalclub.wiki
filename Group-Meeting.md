@@ -20,7 +20,7 @@ TBA
 TBA
 + **11 December 2020**
 Matthias Karlbauer - TBA
-+ **18 December 2020**
++ **18 December 2020**  
 TBA
 
 ***
