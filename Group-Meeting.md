@@ -12,7 +12,7 @@ This is a brief summary of the [Machine Learning for Climate Science](https://ml
 ## Upcoming
 + **13 November 2020**  
 Some results by Markus D, and Lea E. 
-+ **20 November 2020**
++ **20 November 2020**  
 Thomas Gläßle - Gaussian Processes for parameter estimation of PDEs [(Rai 2019)](https://doi.org/10.1007/s00477-019-01709-8)
 + **27 November 2020**  
 Martina Contisciani - Probabilistic models in network analysis
