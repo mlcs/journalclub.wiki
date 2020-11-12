@@ -19,7 +19,7 @@ TBA
 + **4 December 2020**  
 TBA
 + **11 December 2020**  
-Matthias Karlbauer - TBA
+Matthias Karlbauer - Modeling Spatiotemporal Dynamics with a Neural Network Architecture
 + **18 December 2020**  
 TBA
 
