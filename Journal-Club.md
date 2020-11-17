@@ -419,23 +419,15 @@ The presentation can be found [here](files/DiNezio_2020.pdf "Presentation DiNezi
 
 
 
+<a name="10.11.20"/>
 
+## Journal Club 17.11.20 - Wang et al. (2019) Diversity of the Madden-Julian Oscillation
 
+[Wang et al., Sci Adv, 2019](https://advances.sciencemag.org/content/5/7/eaax0220) presented by Felix S.  
+ 
+The presentation can be found [here](files/ "Presentation Wang (2019)").
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Discussion:
+- MJO is the strongest interseasonal variability
+- How can we conclude the effect of Kelvin waves from wind vector fields?
  
