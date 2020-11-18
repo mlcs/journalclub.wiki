@@ -6,8 +6,8 @@
 
 [Tech-tips](tech_tip)
 
-[Journal Club](journalclub)
+[Journal Club](Journal-Club)
 
-[Group Meetings](group_meetings)
+[Group Meetings](Group-Meeting)
 
 [Prediction scores and metrics](scores_metrics)

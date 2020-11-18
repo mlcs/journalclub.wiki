@@ -1,9 +1,27 @@
-# Journal Clubs
+# Journal Club   Machine Learning in Climate Science
 
-This is a summary of the Machine Learning for Climate Science group journal club. It is mainly intended for internal use but can also be seen as our paper review. Currently (Oct. 2020) our Journal Club takes place every Thuesday at 1 pm.
+This is a summary of the [Machine Learning for Climate Science](https://mlcs.github.io) group journal club. It is mainly intended for internal use but can also be seen as our paper review. Currently our Journal Club takes place every Tuesday at 1 pm CEST. Since beginnning of November, it is done entirely online on Zoom:
 
+**Topic:** MLCS Journal Club  
+**Time:** Tuesdays, 1 pm CEST  
+**Join Zoom Meeting:** https://zoom.us/j/93600491273  
+**Meeting ID:** 936 0049 1273  
 
-**Table of Contents:**
+***
+
+## Upcoming
++ **17 November 2020**  
+[Wang, Chen, Liu, Sci Adv, 2019](https://dx.doi.org/10.1126/sciadv.aax0220) to be presented by Felix S.  
++ **24 November 2020**  
+[Pante, Knippertz, Nature Comms, 2020](https://doi.org/10.1038/s41467-019-11081-4) to be presented by Lea E.  
++ **1 December 2020**  
+[Yang et al., Environ Res Lett, 2019](https://doi.org/10.1088/1748-9326/ab5c6f) to be presented by Markus D.  
++ **8 December 2020**  
+[Hegerl et al., Environ Res Lett, 2019](https://doi.org/10.1088/1748-9326/ab4557) to be presented by Bedartha G.  
+
+***
+
+## Past meetings
 
 [01.09.20 - Petersik et al. (2020) Probabilistic ENSO Forecasting](#01.09.20)\
 [02.09.20 - Renard et al. (2019) Hidden Climate Indices for Floodings](#02.09.20)\
@@ -15,7 +33,10 @@ This is a summary of the Machine Learning for Climate Science group journal club
 [28.09.20 - Talk: Climate Change are we up for the Challenge](#28.09.20)\
 [05.10.20 - Deser et al. (2017) ENSO variability](#05.10.20)\
 [13.10.20 - Schneider et al. (2014) Migrations and dynamics of the intertropical convergence zone](#13.10.20)\
-[27.10.20 - Papagiannopoulou (2018) Global hydro-climatic biomes identified via multitask learning](#27.10.20) 
+[27.10.20 - Papagiannopoulou (2018) Global hydro-climatic biomes identified via multitask learning](#27.10.20)\
+[28.10.20 - Ding (2005) Circumglobal Teleconnection in the Northern Hemisphere Summer](#28.10.20)\
+[03.11.20 - Hoskins (2020) The detailed dynamics of the June–August Hadley Cell](#03.11.20)
+[10.11.20 - DiNezio (2020) Emergence of an equatorial mode in the Indian Ocean](#10.11.20)
 
 
 ***
@@ -298,3 +319,115 @@ Discussion:
 - including climate features in the multi task learning  model increases prediction stronger than in the single task learning model
 - log scale for precipitation in the scatter plot would be better
 - this method is well suited for high dimensional input clustering where standard methods, e.g. k-means, etc. are weak
+
+
+
+<a name="28.10.20"/>
+
+## Journal Club 28.10.20 - Ding (2005) Circumglobal Teleconnection in the Northern Hemisphere Summer
+
+[Ding 2005](https://doi.org/10.1175/JCLI3473.1)
+
+Felix S. presented the paper [presentation](files/ding_2005.pdf "Presentation Ding (2005)"):
+
+Ding and Wang show evidence that teleconnections in the Northern Hemisphere are linked with each other during boreal summer and on interannual variability. They term this connection as circumglobal teleconnection (CGT) pattern.
+- geopotential height: the height of one particular pressure, this is an intuitive variable for atmospheric flow 
+- teleconnections their definition: relationship in the low-frequency variability by studying EOFs and look at their spatial regions
+- circumglobal teleconnection is defined by positive correlation of maximum standard deviation of geopotential height, the maximum over india is used as an index CGTI
+- the second EOF of geopotential height shows hight correlation to the CGT
+- CGTI is correlaed to Indian Summer Monsoon but not to ENSO, the correlation between CGTI and ENSO is via ISM 
+- two scenarios qualitatively explain the CGT:
+> 1. anomaly height due to monsoon is transported by rossby waves
+> 2. anomalous height above europe which is transported by rossby wave which gives a height above india
+
+
+Discussion:
+- connection between teleconnections defined as low-frequency variability of EOFs and climate network teleconnections is not fully clear [paper by Donges]
+>- fuzzy network teleconnections may be similar to EOF teleconnections
+>- both definitions are based on the correlation matrix
+- CGT definition has got rising attention in 2020
+
+
+<a name="03.11.20"/>
+
+## Journal Club 03.11.20 - Hoskins (2020) The detailed dynamics of the June–August Hadley Cell 
+
+The paper [Hoskins 2020](DOI: 10.1002/qj.3702) was presented by Bedartha G.
+
+Summary: \
+Hoskins et al. examine the hadley cell in JJA by observing the angular momentum and vorticity. They show,that that tropical convections and meridianal circulations drive the Hadley Cell movement. Thus, the main contribution to the summer (JJA) hadley cell is from the Indian Ocean and the west Pacific. Equatorial air movement from southern to northern Hemisphere occurs in filaments in the upper troposphere. 
+
+
+Observation variables:
+- angular momentum
+- absolute vorticity: vorticity with added earths rotation
+- potential vorticity: vorticity on an isotropic surface
+
+
+Take home message:
+- hadley cell in summer is really only one
+- hadley cell is not at all even around the globe (longitudes)
+- vorticity is strongly related to convection
+
+
+<a name="10.11.20"/>
+
+## Journal Club 10.11.20 - DiNezio (2020) Emergence of an equatorial mode in the Indian Ocean
+
+[DiNezio et al., Sci Adv, 2020](https://dx.doi.org/10.1126/sciadv.aay7684) to be presented by Jakob S.  
+ 
+The presentation can be found [here](files/DiNezio_2020.pdf "Presentation DiNezio (2020)").
+
+**Summary:**
+
+> Methods:
+> 
+> - Numerical simulations of past and future climate changes
+> - Coupled Model Intercomparison Project 5 (CMIP5) run under "buisness as usual" high emission scenario
+> > Only some models get the SST gradient changes in the IO correct
+> - Analyze simulations of the Last Glacial Maximum (LGM) around 21000 years ago (CESM1)
+> 
+> 
+> Results:
+> 
+> - IO normal conditions become more similar to the Pacific and Atlantic with westerly winds and shallower thermocline in the eastern IO
+> - CMIP5 models predict increasing westerly winds with GHG
+> - Under greenhouse warming and LGM the SST variability increases in the eastern equatorial IO (EEIO) 
+> - This could lead to EEIO mode like in Atlantic and Pacific
+> - Causation of the EEIO mode:
+> > 1. Equatorial winds become more easterly
+> > 2. Increased upwelling and eastward shoaling thermocline in JAS
+> > 3. Self enhancing effect known as Bjerknes atmospheric-oceanic feedback
+> > -> Development of SSTAs in EEIO in Aug-Sep-Oct months
+> - EEIO SST variablity is destingued from IOD, which is shown by disabled ENSO and IOD mode in LGM sim.
+> > (disable ENSO and IOD means setting Nino3.4 and IOD index to climatology)
+> - EEIO mode also shows the negative/cold phase 
+> 
+> 
+> Impacts for the second half of the century:
+> 
+> - equatorial mode would drive rainfall variability with stronger amplitude
+> - rainfall deficits (droughts) over the Horn of Africa as well as Southern India
+> - increased rainfall over Indonesia and Northern Australia
+> - so far IOD had not as strong impacts because of its strength
+> - CMIP5 predict 2-4 equatorial IO modes per decade
+
+**Discussion:**
+- Why do only some CMIP5 models show this equatorial mode emergence?
+- Is there some reason for this deviation?
+- Given the CMIP5 models how likely would such an equatorial mode emerge? What are the uncertainties?
+
+
+
+<a name="10.11.20"/>
+
+## Journal Club 17.11.20 - Wang et al. (2019) Diversity of the Madden-Julian Oscillation
+
+[Wang et al., Sci Adv, 2019](https://advances.sciencemag.org/content/5/7/eaax0220) presented by Felix S.  
+ 
+The presentation can be found [here](files/ "Presentation Wang (2019)").
+
+Discussion:
+- MJO is the strongest interseasonal variability
+- How can we conclude the effect of Kelvin waves from wind vector fields?
+ 
